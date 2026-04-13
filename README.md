@@ -1,7 +1,5 @@
 # 🚀 Python Mini Projects Collection
 
-> ⚡ These are small Python tasks completed as part of the **CodeAlpha Internship**.
-
 This repository contains **three Python-based mini projects** demonstrating automation, file handling, and basic user interaction.
 
 ---
